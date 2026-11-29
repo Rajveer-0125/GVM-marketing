@@ -1,0 +1,688 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Our Portfolio | GVM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy: #102D59;
+    --blue: #174A87;
+    --lime: #C7F36B;
+    --white: #FFFFFF;
+    --light: #F7F8FA;
+    --text: #202631;
+    --muted: #697384;
+    --border: #E5E8ED;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.96);
+    border-bottom: 1px solid var(--border);
+}
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -2px;
+}
+.logo span {
+    color: #8DBD36;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+.nav-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: var(--blue);
+}
+.nav-cta {
+    background: var(--navy);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.nav-cta:hover {
+    background: var(--blue);
+}
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    color: var(--navy);
+    cursor: pointer;
+}
+.hero {
+    background: var(--light);
+    padding: 100px 0 90px;
+}
+.hero-content {
+    max-width: 850px;
+}
+.eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(42px, 5.5vw, 68px);
+    line-height: 1.13;
+    margin-bottom: 25px;
+}
+.hero h1 span {
+    color: var(--blue);
+}
+.hero p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 17px;
+}
+.section {
+    padding: 90px 0;
+}
+.section-light {
+    background: var(--light);
+}
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+.section-heading p {
+    color: var(--muted);
+}
+.filter-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 40px;
+}
+.filter-btn {
+    border: 1px solid var(--border);
+    background: white;
+    color: var(--text);
+    padding: 10px 19px;
+    border-radius: 3px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--navy);
+    color: white;
+    border-color: var(--navy);
+}
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 45px 30px;
+}
+.project-card {
+    min-width: 0;
+}
+.project-image {
+    height: 310px;
+    overflow: hidden;
+    background: var(--light);
+    position: relative;
+}
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+.project-card:hover .project-image img {
+    transform: scale(1.04);
+}
+.project-info {
+    padding-top: 20px;
+}
+.project-category {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.project-info h3 {
+    color: var(--navy);
+    font-size: 23px;
+    margin: 8px 0;
+}
+.project-info p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 520px;
+}
+.project-label {
+    display: inline-block;
+    margin-top: 13px;
+    padding: 5px 10px;
+    background: var(--light);
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 700;
+    border: 1px solid var(--border);
+}
+.no-projects {
+    display: none;
+    color: var(--muted);
+    padding: 30px 0;
+}
+.statement {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+    align-items: start;
+}
+.statement h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 39px;
+    line-height: 1.25;
+}
+.statement p {
+    color: var(--muted);
+    margin-bottom: 18px;
+}
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.capability {
+    padding-top: 20px;
+    border-top: 3px solid var(--lime);
+}
+.capability h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+.capability p {
+    color: var(--muted);
+    font-size: 14px;
+}
+.cta {
+    background: var(--navy);
+    padding: 75px 0;
+    color: white;
+}
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.2;
+    max-width: 650px;
+}
+.cta p {
+    color: #D4DCE8;
+    margin-top: 12px;
+}
+.cta-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--lime);
+    color: var(--navy);
+    font-weight: 800;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+.footer {
+    background: #0B2040;
+    color: white;
+    padding: 65px 0 25px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 45px;
+}
+.footer-logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+.footer-logo span {
+    color: var(--lime);
+}
+.footer p {
+    color: #B9C5D5;
+    font-size: 14px;
+    margin-top: 15px;
+    max-width: 340px;
+}
+.footer h4 {
+    margin-bottom: 18px;
+}
+.footer-links {
+    list-style: none;
+}
+.footer-links li {
+    margin: 10px 0;
+}
+.footer-links a {
+    color: #B9C5D5;
+    font-size: 14px;
+}
+.footer-links a:hover {
+    color: var(--lime);
+}
+.footer-bottom {
+    border-top: 1px solid #30415B;
+    padding-top: 22px;
+    color: #B9C5D5;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 15px;
+    }
+    .capability-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 760px) {
+    .container {
+        width: 90%;
+    }
+    .navbar {
+        min-height: 72px;
+    }
+    .menu-btn {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .nav-cta {
+        display: none;
+    }
+    .hero {
+        padding: 75px 0;
+    }
+    .section {
+        padding: 70px 0;
+    }
+    .project-grid,
+    .statement {
+        grid-template-columns: 1fr;
+    }
+    .project-image {
+        height: 260px;
+    }
+    .cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .cta h2 {
+        font-size: 32px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+    .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+@media (max-width: 450px) {
+    .capability-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-grid > div:first-child {
+        grid-column: auto;
+    }
+    .project-image {
+        height: 220px;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+            <li><a href="insights.html" class="nav-link">Insights</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <span class="eyebrow">Our Portfolio</span>
+            <h1>Ideas, Creativity & <span>Digital Possibilities.</span></h1>
+            <p>Explore the types of digital projects and creative solutions that can help businesses build a stronger online presence. This page includes illustrative concepts to demonstrate our areas of work.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Selected Work Concepts</span>
+            <h2>Different Ideas. Different Digital Experiences.</h2>
+            <p>Browse illustrative project concepts across website design, social media, branding and digital advertising.</p>
+        </div>
+
+        <div class="filter-list">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="website">Website Design</button>
+            <button class="filter-btn" data-filter="social">Social Media</button>
+            <button class="filter-btn" data-filter="branding">Branding</button>
+            <button class="filter-btn" data-filter="advertising">Advertising</button>
+        </div>
+
+        <div class="project-grid">
+            <article class="project-card" data-category="website">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=85" alt="Website design concept displayed on a computer">
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Website Design</span>
+                    <h3>Business Website Concept</h3>
+                    <p>A clean digital layout concept for a business that needs clear service information, professional presentation and easy navigation.</p>
+                    <span class="project-label">Illustrative Concept</span>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="social">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=1000&q=85" alt="Social media content planning concept">
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Social Media Marketing</span>
+                    <h3>Social Content Direction</h3>
+                    <p>A sample content direction focused on visual consistency, audience relevance and clear communication across social platforms.</p>
+                    <span class="project-label">Illustrative Concept</span>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="branding">
+                <div class="project-image">
+                    <img src="https://modifyed.in/_next/image/?url=%2Fimages%2Fservices%2Fbranding-and-design-v2%2Fbranding-and-design-services-hero.png&w=3840&q=90" alt="Brand identity and stationery design">
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Branding</span>
+                    <h3>Brand Identity Direction</h3>
+                    <p>An example of how typography, visual elements and a consistent design system can help create a recognizable brand identity.</p>
+                    <span class="project-label">Illustrative Concept</span>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="advertising">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=1000&q=85" alt="Digital advertising campaign planning">
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Performance Marketing</span>
+                    <h3>Digital Campaign Concept</h3>
+                    <p>A campaign planning concept that connects audience research, creative messaging and measurable advertising objectives.</p>
+                    <span class="project-label">Illustrative Concept</span>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="website">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?auto=format&fit=crop&w=1000&q=85" alt="Website interface and design workspace">
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Website Development</span>
+                    <h3>Digital Experience Concept</h3>
+                    <p>A website interface concept focused on presenting information in a structured, accessible and user-friendly way.</p>
+                    <span class="project-label">Illustrative Concept</span>
+                </div>
+            </article>
+
+            <article class="project-card" data-category="social">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1533750349088-cd871a92f312?auto=format&fit=crop&w=1000&q=85" alt="Creative content and marketing planning">
+                </div>
+                <div class="project-info">
+                    <span class="project-category">Creative Strategy</span>
+                    <h3>Content Campaign Concept</h3>
+                    <p>A sample content campaign direction designed around a consistent message, relevant visuals and audience interests.</p>
+                    <span class="project-label">Illustrative Concept</span>
+                </div>
+            </article>
+        </div>
+        <p class="no-projects" id="noProjects">No projects found in this category.</p>
+    </div>
+</section>
+
+<section class="section section-light">
+    <div class="container statement">
+        <div>
+            <span class="eyebrow">How We Think</span>
+            <h2>Every Project Starts With a Clear Purpose.</h2>
+        </div>
+        <div>
+            <p>Good digital work begins with understanding the business, its audience and the problem that needs to be solved. The visual design and marketing approach should support that purpose.</p>
+            <p>We consider the message, user experience, brand identity and business objectives before choosing the right digital direction.</p>
+            <p>Our aim is to create work that is thoughtful, useful and aligned with the needs of each project.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Our Capabilities</span>
+            <h2>Creative and Digital Skills Under One Roof.</h2>
+            <p>Explore the areas where GVM can support your business's digital presence.</p>
+        </div>
+        <div class="capability-grid">
+            <div class="capability">
+                <h3>SEO</h3>
+                <p>Search visibility, keyword research and website content optimization.</p>
+            </div>
+            <div class="capability">
+                <h3>Social Media</h3>
+                <p>Content planning, platform management and audience engagement.</p>
+            </div>
+            <div class="capability">
+                <h3>Advertising</h3>
+                <p>Campaign planning, audience targeting and performance measurement.</p>
+            </div>
+            <div class="capability">
+                <h3>Web Development</h3>
+                <p>Business websites, landing pages and responsive digital experiences.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-inner">
+        <div>
+            <h2>Have a Project in Mind?</h2>
+            <p>Let's discuss your business goals and explore the right digital approach.</p>
+        </div>
+        <a href="contact.html" class="cta-btn">Discuss Your Project ↗</a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">GVM<span>.</span></a>
+                <p>Building Brands. Driving Growth. Thoughtful digital solutions for businesses looking to build a stronger online presence.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="insights.html">Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media.html">Social Media Marketing</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All rights reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+document.getElementById("year").textContent = new Date().getFullYear();
+
+menuBtn.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("show");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
+const noProjects = document.getElementById("noProjects");
+
+filterButtons.forEach(function(button) {
+    button.addEventListener("click", function() {
+        const filter = button.getAttribute("data-filter");
+        let visibleCount = 0;
+
+        filterButtons.forEach(function(item) {
+            item.classList.remove("active");
+        });
+
+        button.classList.add("active");
+
+        projectCards.forEach(function(card) {
+            const category = card.getAttribute("data-category");
+            const show = filter === "all" || filter === category;
+            card.style.display = show ? "block" : "none";
+
+            if (show) {
+                visibleCount++;
+            }
+        });
+
+        noProjects.style.display = visibleCount === 0 ? "block" : "none";
+    });
+});
+</script>
+
+</body>
+</html>

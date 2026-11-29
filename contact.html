@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact GVM | Let's Discuss Your Project</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy: #102D59;
+    --blue: #174A87;
+    --lime: #C7F36B;
+    --white: #FFFFFF;
+    --light: #F7F8FA;
+    --text: #202631;
+    --muted: #697384;
+    --border: #E5E8ED;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #FFFFFF;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -2px;
+}
+.logo span {
+    color: #8DBD36;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+.nav-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: var(--blue);
+}
+.nav-cta {
+    background: var(--navy);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+}
+.nav-cta:hover {
+    background: var(--blue);
+}
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    color: var(--navy);
+    cursor: pointer;
+}
+.hero {
+    background: var(--light);
+    padding: 90px 0;
+}
+.hero-content {
+    max-width: 850px;
+}
+.eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(42px, 5.5vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+.hero h1 span {
+    color: var(--blue);
+}
+.hero p {
+    max-width: 650px;
+    color: var(--muted);
+    font-size: 17px;
+}
+.section {
+    padding: 90px 0;
+}
+.contact-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+    align-items: start;
+}
+.contact-info h2,
+.form-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.25;
+    margin-bottom: 18px;
+}
+.contact-info > p,
+.form-heading p {
+    color: var(--muted);
+    margin-bottom: 30px;
+}
+.info-item {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border);
+}
+.info-item h3 {
+    color: var(--navy);
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+.info-item p,
+.info-item a {
+    color: var(--muted);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+.info-item a:hover {
+    color: var(--blue);
+}
+.form-box {
+    padding: 40px;
+    background: var(--light);
+    border: 1px solid var(--border);
+}
+.form-heading {
+    margin-bottom: 30px;
+}
+.form-heading h2 {
+    font-size: 32px;
+}
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+.form-group.full {
+    grid-column: 1 / -1;
+}
+.form-group label {
+    color: var(--navy);
+    font-size: 13px;
+    font-weight: 700;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid var(--border);
+    border-radius: 3px;
+    background: white;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--blue);
+}
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+.submit-btn {
+    margin-top: 22px;
+    padding: 15px 25px;
+    border: none;
+    border-radius: 3px;
+    background: var(--navy);
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.submit-btn:hover {
+    background: var(--blue);
+}
+.submit-btn:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+.form-status {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+.location-section {
+    background: var(--light);
+    padding: 75px 0;
+}
+.location-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+.location-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 38px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+.location-content p {
+    color: var(--muted);
+}
+.location-panel {
+    min-height: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: var(--navy);
+    color: white;
+    padding: 30px;
+}
+.location-panel h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+}
+.location-panel p {
+    color: #D4DCE8;
+    margin-top: 8px;
+}
+.cta {
+    background: var(--navy);
+    padding: 75px 0;
+    color: white;
+}
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    line-height: 1.2;
+}
+.cta p {
+    color: #D4DCE8;
+    margin-top: 12px;
+}
+.cta-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--lime);
+    color: var(--navy);
+    font-weight: 800;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+.footer {
+    background: #0B2040;
+    color: white;
+    padding: 65px 0 25px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 45px;
+}
+.footer-logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+.footer-logo span {
+    color: var(--lime);
+}
+.footer p {
+    color: #B9C5D5;
+    font-size: 14px;
+    margin-top: 15px;
+    max-width: 340px;
+}
+.footer h4 {
+    margin-bottom: 18px;
+}
+.footer-links {
+    list-style: none;
+}
+.footer-links li {
+    margin: 10px 0;
+}
+.footer-links a {
+    color: #B9C5D5;
+    font-size: 14px;
+}
+.footer-links a:hover {
+    color: var(--lime);
+}
+.footer-bottom {
+    border-top: 1px solid #30415B;
+    padding-top: 22px;
+    color: #B9C5D5;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 15px;
+    }
+    .contact-layout {
+        gap: 35px;
+    }
+}
+@media (max-width: 760px) {
+    .container {
+        width: 90%;
+    }
+    .navbar {
+        min-height: 72px;
+    }
+    .menu-btn {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .nav-cta {
+        display: none;
+    }
+    .hero {
+        padding: 70px 0;
+    }
+    .section {
+        padding: 70px 0;
+    }
+    .contact-layout,
+    .location-content {
+        grid-template-columns: 1fr;
+    }
+    .form-box {
+        padding: 25px;
+    }
+    .cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .cta h2 {
+        font-size: 32px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+    .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+@media (max-width: 450px) {
+    .form-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .form-group.full {
+        grid-column: auto;
+    }
+    .footer-grid > div:first-child {
+        grid-column: auto;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="insights.html" class="nav-link">Insights</a></li>
+            <li><a href="contact.html" class="nav-link active">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+            <span class="eyebrow">Contact GVM</span>
+            <h1>Let's Start a <span>Conversation.</span></h1>
+            <p>Have a business idea, marketing requirement or website project? Tell us what you are planning. We would be happy to understand your requirements.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container contact-layout">
+        <div class="contact-info">
+            <span class="eyebrow">Get in Touch</span>
+            <h2>We Would Like to Hear From You.</h2>
+            <p>Share a few details about your business and what you want to achieve. We can discuss the next steps together.</p>
+
+            <div class="info-item">
+                <h3>Email Address</h3>
+                <a href="mailto:rajveervanzara180@gmail.com">rajveervanzara180@gmail.com</a>
+            </div>
+
+            <div class="info-item">
+                <h3>Phone Number</h3>
+                <a href="tel:+918488997222">+91 8488997222</a>
+            </div>
+
+            <div class="info-item">
+                <h3>Location</h3>
+                <p>Ahmedabad, Gujarat, India</p>
+            </div>
+
+            <div class="info-item">
+                <h3>Working Together</h3>
+                <p>SEO, Social Media Marketing, Performance Marketing and Website Development.</p>
+            </div>
+        </div>
+
+        <div class="form-box">
+            <div class="form-heading">
+                <span class="eyebrow">Project Enquiry</span>
+                <h2>Tell Us About Your Project.</h2>
+                <p>Fill in the details below and we will get back to you.</p>
+            </div>
+
+            <form id="contactForm">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Your phone number" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="business">Business Name</label>
+                        <input type="text" id="business" name="business" placeholder="Your business name">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="service">Service Required *</label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option value="SEO">Search Engine Optimization</option>
+                            <option value="Social Media Marketing">Social Media Marketing</option>
+                            <option value="Performance Marketing">Performance Marketing</option>
+                            <option value="Website Development">Website Development</option>
+                            <option value="Multiple Services">Multiple Services</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="budget">Estimated Budget</label>
+                        <select id="budget" name="budget">
+                            <option value="">Select your budget</option>
+                            <option value="Below ₹10,000">Below ₹10,000</option>
+                            <option value="₹10,000 - ₹25,000">₹10,000 - ₹25,000</option>
+                            <option value="₹25,000 - ₹50,000">₹25,000 - ₹50,000</option>
+                            <option value="₹50,000 - ₹1,00,000">₹50,000 - ₹1,00,000</option>
+                            <option value="Above ₹1,00,000">Above ₹1,00,000</option>
+                            <option value="Not Decided">Not Decided</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="timeline">Project Timeline</label>
+                        <select id="timeline" name="timeline">
+                            <option value="">Select a timeline</option>
+                            <option value="Immediately">Immediately</option>
+                            <option value="Within 2 Weeks">Within 2 Weeks</option>
+                            <option value="Within a Month">Within a Month</option>
+                            <option value="Just Exploring">Just Exploring</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="message">Tell Us About Your Requirements *</label>
+                        <textarea id="message" name="message" placeholder="Describe your project or business requirements..." required></textarea>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn" id="submitBtn">Submit Enquiry ↗</button>
+                <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<section class="location-section">
+    <div class="container location-content">
+        <div>
+            <span class="eyebrow">Our Location</span>
+            <h2>Based in Ahmedabad. Ready to Connect.</h2>
+            <p>GVM is based in Ahmedabad, Gujarat, India. We welcome enquiries from businesses looking for digital marketing and website development support.</p>
+        </div>
+        <div class="location-panel">
+            <div>
+                <h3>GVM.</h3>
+                <p>Ahmedabad, Gujarat, India</p>
+                <p>Building Brands. Driving Growth.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-inner">
+        <div>
+            <h2>Have a Quick Question?</h2>
+            <p>Reach out by email or phone to discuss your requirements.</p>
+        </div>
+        <a href="mailto:rajveervanzara180@gmail.com" class="cta-btn">Email GVM ↗</a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">GVM<span>.</span></a>
+                <p>Building Brands. Driving Growth. Thoughtful digital solutions for businesses looking to build a stronger online presence.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="insights.html">Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media.html">Social Media Marketing</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All rights reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+menuBtn.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("show");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+
+const contactForm = document.getElementById("contactForm");
+const submitBtn = document.getElementById("submitBtn");
+const formStatus = document.getElementById("formStatus");
+
+contactForm.addEventListener("submit", async function(event) {
+    event.preventDefault();
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Sending...";
+    formStatus.textContent = "";
+
+    const formData = Object.fromEntries(new FormData(contactForm).entries());
+
+    try {
+        const response = await fetch("http://localhost:3000/api/contact", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(formData)
+        });
+
+        const result = await response.json();
+
+        if (!response.ok) {
+            throw new Error(result.message || "Unable to send your enquiry.");
+        }
+
+        formStatus.style.color = "green";
+        formStatus.textContent = "Thank you! Your enquiry has been submitted successfully.";
+        contactForm.reset();
+
+    } catch (error) {
+        formStatus.style.color = "red";
+        formStatus.textContent = "Your enquiry could not be sent. Please try again or contact us by email.";
+    }
+
+    submitBtn.disabled = false;
+    submitBtn.textContent = "Submit Enquiry ↗";
+});
+</script>
+
+</body>
+</html>

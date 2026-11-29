@@ -1,0 +1,1024 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Marketing | GVM</title>
+    <meta name="description" content="Explore GVM social media marketing services, including content strategy, social media management, creative content and audience engagement in Ahmedabad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #102D59;
+            --blue: #174A87;
+            --lime: #C7F36B;
+            --white: #FFFFFF;
+            --offwhite: #F7F8FA;
+            --text: #202631;
+            --muted: #697384;
+            --border: #E5E8ED;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--navy);
+            letter-spacing: -2px;
+        }
+
+        .logo span {
+            color: #8DBD36;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--blue);
+        }
+
+        .nav-cta {
+            background: var(--navy);
+            color: var(--white);
+            padding: 12px 22px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--blue);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 27px;
+            color: var(--navy);
+            cursor: pointer;
+        }
+
+        .hero {
+            background: var(--offwhite);
+            padding: 95px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 5vw, 62px);
+            line-height: 1.15;
+            color: var(--navy);
+            margin-bottom: 24px;
+        }
+
+        .hero h1 span {
+            color: var(--blue);
+        }
+
+        .hero-text {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 570px;
+            margin-bottom: 32px;
+        }
+
+        .primary-btn {
+            display: inline-block;
+            background: var(--navy);
+            color: var(--white);
+            padding: 15px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-btn:hover {
+            background: var(--blue);
+            transform: translateY(-2px);
+        }
+
+        .secondary-btn {
+            display: inline-block;
+            color: var(--navy);
+            border: 1px solid var(--navy);
+            padding: 14px 24px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-left: 12px;
+            transition: 0.3s;
+        }
+
+        .secondary-btn:hover {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .intro {
+            padding: 100px 0;
+        }
+
+        .section-heading {
+            max-width: 760px;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 4vw, 44px);
+            color: var(--navy);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .intro-content h3 {
+            color: var(--navy);
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+
+        .intro-content p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .platforms {
+            background: var(--navy);
+            padding: 55px 0;
+            color: var(--white);
+        }
+
+        .platforms-content {
+            text-align: center;
+        }
+
+        .platforms h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .platform-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .platform-list span {
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .services {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0 55px;
+        }
+
+        .service-item {
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .service-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .service-number {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .service-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--lime);
+            color: var(--navy);
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .service-item h3 {
+            color: var(--navy);
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .service-item ul {
+            padding-left: 18px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .service-item li {
+            margin-bottom: 6px;
+        }
+
+        .strategy {
+            padding: 100px 0;
+        }
+
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .strategy-image img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .strategy-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 39px;
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 20px;
+        }
+
+        .strategy-content p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .strategy-list {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .strategy-list li {
+            border-bottom: 1px solid var(--border);
+            padding: 13px 0;
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .strategy-list li::before {
+            content: "✓";
+            color: var(--blue);
+            font-weight: 800;
+            margin-right: 12px;
+        }
+
+        .process {
+            background: var(--offwhite);
+            padding: 100px 0;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .process-item {
+            border-top: 3px solid var(--lime);
+            padding-top: 22px;
+        }
+
+        .process-item span {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 13px;
+        }
+
+        .process-item h3 {
+            color: var(--navy);
+            margin: 12px 0;
+            font-size: 19px;
+        }
+
+        .process-item p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .content-section {
+            padding: 100px 0;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .content-image img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .content-text h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 38px;
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 18px;
+        }
+
+        .content-text p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .faq {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .faq-list {
+            max-width: 850px;
+        }
+
+        .faq-item {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item h3 {
+            color: var(--navy);
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .faq-item p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .cta {
+            padding: 85px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: clamp(32px, 4vw, 45px);
+            margin-bottom: 18px;
+        }
+
+        .cta p {
+            max-width: 600px;
+            margin: 0 auto 28px;
+            color: var(--muted);
+        }
+
+        .footer {
+            background: #0B2142;
+            color: var(--white);
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 45px;
+        }
+
+        .footer-logo {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 12px;
+        }
+
+        .footer-logo span {
+            color: var(--lime);
+        }
+
+        .footer p {
+            color: #C3CDDA;
+            font-size: 14px;
+            max-width: 290px;
+        }
+
+        .footer h4 {
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer li {
+            margin-bottom: 11px;
+            color: #C3CDDA;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            color: var(--lime);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            color: #C3CDDA;
+            font-size: 13px;
+        }
+
+        @media (max-width: 950px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .strategy-grid,
+            .content-grid {
+                gap: 35px;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .hero {
+                padding: 65px 0;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .strategy-grid,
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image img,
+            .intro-image img,
+            .strategy-image img,
+            .content-image img {
+                height: 300px;
+            }
+
+            .intro,
+            .services,
+            .strategy,
+            .content-section,
+            .process,
+            .faq {
+                padding: 70px 0;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .platform-list {
+                gap: 10px;
+            }
+
+            .platform-list span {
+                padding: 10px 15px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px 20px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .secondary-btn {
+                margin: 12px 0 0;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link active">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="insights.html" class="nav-link">Insights</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="eyebrow">Social Media Marketing</div>
+                <h1>Build Connections. Create a <span>Stronger Brand.</span></h1>
+                <p class="hero-text">Social media is more than posting regularly. It is about understanding your audience, sharing relevant content and building meaningful connections around your business.</p>
+                <a href="contact.html" class="primary-btn">Discuss Your Social Strategy ↗</a>
+                <a href="#social-services" class="secondary-btn">Explore Services</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=1100&q=85" alt="Social media marketing and digital content displayed on a screen">
+            </div>
+        </div>
+    </section>
+
+    <section class="intro">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">The Role of Social Media</div>
+                <h2>Your Audience Is Having Conversations. Give Your Brand a Place in Them.</h2>
+                <p>Social media platforms allow businesses to communicate with audiences, share useful information, present their products and services, and understand customer interests.</p>
+            </div>
+            <div class="intro-grid">
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85" alt="Marketing team discussing creative business strategy">
+                </div>
+                <div class="intro-content">
+                    <h3>Make Every Post Serve a Purpose</h3>
+                    <p>A well-planned social media presence starts with a clear understanding of your business identity and target audience.</p>
+                    <p>From educational posts and brand storytelling to short-form videos and campaign content, every format can support a different communication goal.</p>
+                    <p>GVM focuses on creating an organized social media approach that connects content with business objectives.</p>
+                    <a href="contact.html" class="primary-btn">Plan Your Social Media ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="platforms">
+        <div class="container platforms-content">
+            <h2>Platforms We Can Help You Work With</h2>
+            <div class="platform-list">
+                <span>Instagram</span>
+                <span>Facebook</span>
+                <span>LinkedIn</span>
+                <span>YouTube</span>
+                <span>Pinterest</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="social-services">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Our Social Media Services</div>
+                <h2>Everything Your Brand Needs to Communicate Better.</h2>
+                <p>Our services cover the planning, creative and management activities involved in building a consistent social media presence.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">01 / STRATEGY</span>
+                        <span class="service-icon">◎</span>
+                    </div>
+                    <h3>Social Media Strategy</h3>
+                    <p>Develop a structured social media plan based on your business objectives, audience and brand identity.</p>
+                    <ul>
+                        <li>Audience research</li>
+                        <li>Competitor analysis</li>
+                        <li>Platform selection</li>
+                        <li>Content direction and planning</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">02 / CONTENT</span>
+                        <span class="service-icon">✎</span>
+                    </div>
+                    <h3>Content Creation</h3>
+                    <p>Create relevant and visually consistent content that communicates your brand message clearly.</p>
+                    <ul>
+                        <li>Social media post concepts</li>
+                        <li>Creative captions and descriptions</li>
+                        <li>Reels and short-form video concepts</li>
+                        <li>Educational and informational content</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">03 / MANAGEMENT</span>
+                        <span class="service-icon">▤</span>
+                    </div>
+                    <h3>Social Media Management</h3>
+                    <p>Maintain an organized and consistent presence across selected social media platforms.</p>
+                    <ul>
+                        <li>Content calendar preparation</li>
+                        <li>Post scheduling and publishing</li>
+                        <li>Profile updates</li>
+                        <li>Content coordination</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">04 / ENGAGEMENT</span>
+                        <span class="service-icon">↗</span>
+                    </div>
+                    <h3>Audience Engagement</h3>
+                    <p>Support meaningful communication between your business and its online audience.</p>
+                    <ul>
+                        <li>Comment and message response guidance</li>
+                        <li>Community interaction planning</li>
+                        <li>Audience feedback monitoring</li>
+                        <li>Brand communication consistency</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">05 / CAMPAIGNS</span>
+                        <span class="service-icon">◈</span>
+                    </div>
+                    <h3>Social Media Campaigns</h3>
+                    <p>Plan campaign-based content around specific business activities, launches and communication goals.</p>
+                    <ul>
+                        <li>Campaign concepts and themes</li>
+                        <li>Promotional content planning</li>
+                        <li>Creative coordination</li>
+                        <li>Campaign performance review</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">06 / ANALYTICS</span>
+                        <span class="service-icon">⌁</span>
+                    </div>
+                    <h3>Social Media Analytics</h3>
+                    <p>Review platform insights to understand how audiences interact with your content and brand.</p>
+                    <ul>
+                        <li>Reach and impressions analysis</li>
+                        <li>Engagement rate monitoring</li>
+                        <li>Audience growth review</li>
+                        <li>Content performance reporting</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="strategy">
+        <div class="container strategy-grid">
+            <div class="strategy-image">
+                <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=1000&q=85" alt="Team collaborating on social media content strategy">
+            </div>
+            <div class="strategy-content">
+                <div class="eyebrow">Content With Direction</div>
+                <h2>Different Content. Different Purposes. One Brand Identity.</h2>
+                <p>A good content plan balances different types of communication instead of repeating the same promotional message.</p>
+                <p>Understanding content categories helps businesses maintain variety while staying consistent with their brand voice.</p>
+                <ul class="strategy-list">
+                    <li>Educational and informational content</li>
+                    <li>Brand awareness and storytelling</li>
+                    <li>Product and service information</li>
+                    <li>Customer questions and FAQs</li>
+                    <li>Behind-the-scenes content</li>
+                    <li>Campaign and announcement posts</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Our Working Process</div>
+                <h2>From Understanding Your Brand to Managing Its Presence.</h2>
+                <p>A structured process helps keep social media activity connected to your business goals.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-item">
+                    <span>STEP 01</span>
+                    <h3>Discover</h3>
+                    <p>Understand your business, audience, industry and current social media presence.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 02</span>
+                    <h3>Plan</h3>
+                    <p>Prepare a content direction, platform strategy and publishing calendar.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 03</span>
+                    <h3>Create</h3>
+                    <p>Develop content and coordinate publishing according to the approved plan.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 04</span>
+                    <h3>Review</h3>
+                    <p>Study content performance and identify opportunities for improvement.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container content-grid">
+            <div class="content-text">
+                <div class="eyebrow">Measure What Matters</div>
+                <h2>Understand Your Social Media Performance.</h2>
+                <p>Social media analytics help businesses understand how people discover and interact with their content.</p>
+                <p>Instead of looking at follower counts alone, it is useful to review different indicators based on the campaign objective.</p>
+                <p>Reach, impressions, engagement, profile visits, link clicks and enquiries can each provide different insights into audience behaviour.</p>
+            </div>
+            <div class="content-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=85" alt="Social media performance analytics dashboard">
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Frequently Asked Questions</div>
+                <h2>Social Media Marketing Explained.</h2>
+                <p>Some common questions about social media marketing and how businesses can use it.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>What is social media marketing?</h3>
+                    <p>Social media marketing involves using platforms such as Instagram, Facebook and LinkedIn to communicate with audiences, publish content and support business objectives.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Which social media platform is best for a business?</h3>
+                    <p>The right platform depends on your target audience, industry, content format and business goals. A business should choose platforms where its intended audience is active.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How often should a business post on social media?</h3>
+                    <p>Posting frequency depends on the platform, available resources and content strategy. A consistent and manageable schedule is generally more useful than publishing content without a plan.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is the difference between social media marketing and social media advertising?</h3>
+                    <p>Social media marketing includes organic content, community engagement and overall platform strategy. Social media advertising involves paid placements designed to reach selected audiences.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is an engagement rate?</h3>
+                    <p>Engagement rate is a metric used to understand interactions with content. Depending on the calculation method, it may include likes, comments, shares and saves relative to reach, impressions or followers.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can social media marketing help local businesses?</h3>
+                    <p>Yes. Social media can help local businesses communicate updates, introduce services, share useful information and interact with people in their communities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <div class="eyebrow">Let's Build Your Brand Presence</div>
+            <h2>Give Your Social Media a Clear Direction.</h2>
+            <p>Tell us about your business, audience and social media goals. Let's discuss a content and marketing approach that makes sense for your brand.</p>
+            <a href="contact.html" class="primary-btn">Get in Touch with GVM ↗</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">GVM<span>.</span></div>
+                <p>Building Brands. Driving Growth. Thoughtful digital marketing solutions for businesses ready to move forward.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="seo.html">SEO</a></li>
+                    <li><a href="social-media.html">Social Media Marketing</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Ahmedabad, Gujarat, India</li>
+                    <li><a href="mailto:rajveervanzara180@gmail.com">Email GVM</a></li>
+                    <li><a href="tel:+918488997222">+91 8488997222</a></li>
+                    <li><a href="contact.html">Send an Enquiry</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All rights reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    menuBtn.addEventListener("click", function() {
+        const isOpen = navLinks.classList.toggle("show");
+        menuBtn.setAttribute("aria-expanded", isOpen);
+    });
+
+    navLinks.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("show");
+            menuBtn.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
+
+</body>
+</html>

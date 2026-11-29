@@ -1,0 +1,1153 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Performance Marketing Services | GVM</title>
+    <meta name="description" content="Explore GVM performance marketing services, including Google Ads, Meta Ads, campaign strategy, conversion tracking and advertising analytics in Ahmedabad.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #102D59;
+            --blue: #174A87;
+            --lime: #C7F36B;
+            --white: #FFFFFF;
+            --offwhite: #F7F8FA;
+            --text: #202631;
+            --muted: #697384;
+            --border: #E5E8ED;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--navy);
+            letter-spacing: -2px;
+        }
+
+        .logo span {
+            color: #8DBD36;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--blue);
+        }
+
+        .nav-cta {
+            background: var(--navy);
+            color: var(--white);
+            padding: 12px 22px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--blue);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 27px;
+            color: var(--navy);
+            cursor: pointer;
+        }
+
+        .hero {
+            background: var(--offwhite);
+            padding: 95px 0;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 5vw, 62px);
+            line-height: 1.15;
+            color: var(--navy);
+            margin-bottom: 24px;
+        }
+
+        .hero h1 span {
+            color: var(--blue);
+        }
+
+        .hero-text {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 570px;
+            margin-bottom: 32px;
+        }
+
+        .primary-btn {
+            display: inline-block;
+            background: var(--navy);
+            color: var(--white);
+            padding: 15px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-btn:hover {
+            background: var(--blue);
+            transform: translateY(-2px);
+        }
+
+        .secondary-btn {
+            display: inline-block;
+            color: var(--navy);
+            border: 1px solid var(--navy);
+            padding: 14px 24px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-left: 12px;
+            transition: 0.3s;
+        }
+
+        .secondary-btn:hover {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .intro {
+            padding: 100px 0;
+        }
+
+        .section-heading {
+            max-width: 760px;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 4vw, 44px);
+            color: var(--navy);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .intro-image img {
+            width: 100%;
+            height: 390px;
+            object-fit: cover;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .intro-content h3 {
+            color: var(--navy);
+            font-size: 24px;
+            margin-bottom: 16px;
+        }
+
+        .intro-content p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .platforms {
+            background: var(--navy);
+            padding: 55px 0;
+            color: var(--white);
+        }
+
+        .platforms-content {
+            text-align: center;
+        }
+
+        .platforms h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .platform-list {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        .platform-list span {
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 12px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .services {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0 55px;
+        }
+
+        .service-item {
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .service-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .service-number {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .service-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--lime);
+            color: var(--navy);
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .service-item h3 {
+            color: var(--navy);
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .service-item ul {
+            padding-left: 18px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .service-item li {
+            margin-bottom: 6px;
+        }
+
+        .channels {
+            padding: 100px 0;
+        }
+
+        .channel-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 35px;
+        }
+
+        .channel-item {
+            padding: 35px;
+            border: 1px solid var(--border);
+            border-radius: 5px;
+        }
+
+        .channel-label {
+            color: var(--blue);
+            font-size: 12px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            margin-bottom: 14px;
+        }
+
+        .channel-item h3 {
+            color: var(--navy);
+            font-size: 25px;
+            margin-bottom: 14px;
+        }
+
+        .channel-item p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .channel-item ul {
+            padding-left: 18px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .channel-item li {
+            margin-bottom: 8px;
+        }
+
+        .strategy {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .strategy-grid {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .strategy-image img {
+            width: 100%;
+            height: 430px;
+            object-fit: cover;
+            border-radius: 5px;
+        }
+
+        .strategy-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 39px;
+            line-height: 1.2;
+            color: var(--navy);
+            margin-bottom: 20px;
+        }
+
+        .strategy-content p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .strategy-list {
+            list-style: none;
+            margin-top: 25px;
+        }
+
+        .strategy-list li {
+            border-bottom: 1px solid var(--border);
+            padding: 13px 0;
+            color: var(--text);
+            font-weight: 600;
+        }
+
+        .strategy-list li::before {
+            content: "✓";
+            color: var(--blue);
+            font-weight: 800;
+            margin-right: 12px;
+        }
+
+        .process {
+            padding: 100px 0;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .process-item {
+            border-top: 3px solid var(--lime);
+            padding-top: 22px;
+        }
+
+        .process-item span {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 13px;
+        }
+
+        .process-item h3 {
+            color: var(--navy);
+            margin: 12px 0;
+            font-size: 19px;
+        }
+
+        .process-item p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .measurement {
+            background: var(--navy);
+            color: var(--white);
+            padding: 90px 0;
+        }
+
+        .measurement-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .measurement h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 39px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .measurement p {
+            color: #D4DDEA;
+            margin-bottom: 18px;
+        }
+
+        .metric-list {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .metric-item {
+            border: 1px solid rgba(255,255,255,0.2);
+            padding: 20px;
+            border-radius: 4px;
+        }
+
+        .metric-item h3 {
+            color: var(--lime);
+            font-size: 17px;
+            margin-bottom: 6px;
+        }
+
+        .metric-item p {
+            font-size: 13px;
+            margin: 0;
+        }
+
+        .faq {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .faq-list {
+            max-width: 850px;
+        }
+
+        .faq-item {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item h3 {
+            color: var(--navy);
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .faq-item p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .cta {
+            padding: 85px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: clamp(32px, 4vw, 45px);
+            margin-bottom: 18px;
+        }
+
+        .cta p {
+            max-width: 600px;
+            margin: 0 auto 28px;
+            color: var(--muted);
+        }
+
+        .footer {
+            background: #0B2142;
+            color: var(--white);
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 45px;
+        }
+
+        .footer-logo {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 12px;
+        }
+
+        .footer-logo span {
+            color: var(--lime);
+        }
+
+        .footer p {
+            color: #C3CDDA;
+            font-size: 14px;
+            max-width: 290px;
+        }
+
+        .footer h4 {
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer li {
+            margin-bottom: 11px;
+            color: #C3CDDA;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            color: var(--lime);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            color: #C3CDDA;
+            font-size: 13px;
+        }
+
+        @media (max-width: 950px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .strategy-grid,
+            .measurement-grid {
+                gap: 35px;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .hero {
+                padding: 65px 0;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .strategy-grid,
+            .measurement-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image img,
+            .intro-image img,
+            .strategy-image img {
+                height: 300px;
+            }
+
+            .intro,
+            .services,
+            .channels,
+            .strategy,
+            .process,
+            .faq {
+                padding: 70px 0;
+            }
+
+            .service-grid,
+            .channel-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .channel-item {
+                padding: 25px;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .metric-list {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px 20px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .secondary-btn {
+                margin: 12px 0 0;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .metric-list {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link active">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="insights.html" class="nav-link">Insights</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="eyebrow">Performance Marketing</div>
+                <h1>Turn Advertising into <span>Measurable Action.</span></h1>
+                <p class="hero-text">Reach the right audience, communicate the right message and understand how your advertising campaigns perform through a structured, data-informed approach.</p>
+                <a href="contact.html" class="primary-btn">Discuss Your Campaign ↗</a>
+                <a href="#performance-services" class="secondary-btn">Explore Services</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1100&q=85" alt="Digital advertising performance analytics dashboard">
+            </div>
+        </div>
+    </section>
+
+    <section class="intro">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Advertising With Purpose</div>
+                <h2>Every Campaign Needs a Clear Business Objective.</h2>
+                <p>Performance marketing uses digital advertising channels and measurable campaign data to support specific business goals, such as website visits, enquiries, registrations or purchases.</p>
+            </div>
+            <div class="intro-grid">
+                <div class="intro-image">
+                    <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=85" alt="Marketing team reviewing campaign planning">
+                </div>
+                <div class="intro-content">
+                    <h3>Make Better Decisions With Campaign Data</h3>
+                    <p>Successful advertising involves more than launching an advertisement. It requires audience research, creative planning, budget management and continuous performance review.</p>
+                    <p>At GVM, campaigns are planned around the business objective and the audience they need to reach.</p>
+                    <p>We focus on understanding campaign performance so that future decisions can be informed by meaningful data.</p>
+                    <a href="contact.html" class="primary-btn">Plan Your Campaign ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="platforms">
+        <div class="container platforms-content">
+            <h2>Advertising Platforms</h2>
+            <div class="platform-list">
+                <span>Google Ads</span>
+                <span>Meta Ads</span>
+                <span>Facebook Ads</span>
+                <span>Instagram Ads</span>
+                <span>YouTube Ads</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="performance-services">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Our Performance Marketing Services</div>
+                <h2>Campaign Solutions Built Around Your Objectives.</h2>
+                <p>From campaign planning to performance analysis, each activity plays a role in building a more structured advertising process.</p>
+            </div>
+
+            <div class="service-grid">
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">01 / GOOGLE ADS</span>
+                        <span class="service-icon">G</span>
+                    </div>
+                    <h3>Google Ads Management</h3>
+                    <p>Connect with people searching for relevant products, services and information through Google's advertising network.</p>
+                    <ul>
+                        <li>Search campaign planning</li>
+                        <li>Keyword research</li>
+                        <li>Ad copy development</li>
+                        <li>Campaign optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">02 / META ADS</span>
+                        <span class="service-icon">M</span>
+                    </div>
+                    <h3>Meta Ads Management</h3>
+                    <p>Plan paid advertising campaigns across Facebook and Instagram to reach selected audiences.</p>
+                    <ul>
+                        <li>Campaign objective selection</li>
+                        <li>Audience targeting</li>
+                        <li>Creative and ad copy planning</li>
+                        <li>Campaign performance review</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">03 / LEAD GENERATION</span>
+                        <span class="service-icon">↗</span>
+                    </div>
+                    <h3>Lead Generation Campaigns</h3>
+                    <p>Build campaigns designed to encourage relevant audiences to submit enquiries or request more information.</p>
+                    <ul>
+                        <li>Lead campaign planning</li>
+                        <li>Enquiry form strategy</li>
+                        <li>Landing page recommendations</li>
+                        <li>Lead quality review</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">04 / REMARKETING</span>
+                        <span class="service-icon">◎</span>
+                    </div>
+                    <h3>Remarketing Campaigns</h3>
+                    <p>Reconnect with eligible audiences who have previously interacted with your website or advertising content.</p>
+                    <ul>
+                        <li>Audience segment planning</li>
+                        <li>Website visitor remarketing</li>
+                        <li>Campaign message planning</li>
+                        <li>Audience exclusion settings</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">05 / CONVERSION TRACKING</span>
+                        <span class="service-icon">⌁</span>
+                    </div>
+                    <h3>Conversion Tracking</h3>
+                    <p>Measure important actions that people take after interacting with your advertising campaigns.</p>
+                    <ul>
+                        <li>Conversion action planning</li>
+                        <li>Tracking setup guidance</li>
+                        <li>Website event measurement</li>
+                        <li>Tracking quality checks</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">06 / ANALYTICS</span>
+                        <span class="service-icon">▤</span>
+                    </div>
+                    <h3>Campaign Analysis & Reporting</h3>
+                    <p>Understand advertising results through relevant metrics and regular campaign performance reviews.</p>
+                    <ul>
+                        <li>Click and impression analysis</li>
+                        <li>Cost per click monitoring</li>
+                        <li>Conversion rate review</li>
+                        <li>Campaign reporting and insights</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="channels">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Advertising Channels</div>
+                <h2>Choose the Right Platform for the Right Audience.</h2>
+                <p>Different advertising platforms serve different user behaviours. The right channel depends on your audience, offer, budget and campaign objective.</p>
+            </div>
+
+            <div class="channel-grid">
+                <div class="channel-item">
+                    <div class="channel-label">SEARCH ADVERTISING</div>
+                    <h3>Google Ads</h3>
+                    <p>Search advertising can help businesses appear when people actively search for relevant products, services or solutions.</p>
+                    <ul>
+                        <li>Reach audiences with relevant search intent</li>
+                        <li>Organize campaigns around keyword themes</li>
+                        <li>Measure clicks and conversion actions</li>
+                        <li>Manage budgets across campaigns</li>
+                    </ul>
+                </div>
+
+                <div class="channel-item">
+                    <div class="channel-label">SOCIAL MEDIA ADVERTISING</div>
+                    <h3>Meta Ads</h3>
+                    <p>Meta advertising can help businesses reach audiences through Facebook and Instagram based on campaign objectives and available targeting options.</p>
+                    <ul>
+                        <li>Build brand awareness campaigns</li>
+                        <li>Plan lead generation campaigns</li>
+                        <li>Use image, video and carousel creatives</li>
+                        <li>Review audience and campaign engagement</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="strategy">
+        <div class="container strategy-grid">
+            <div class="strategy-image">
+                <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85" alt="Performance marketing data and advertising analytics">
+            </div>
+            <div class="strategy-content">
+                <div class="eyebrow">A Data-Informed Approach</div>
+                <h2>Understand the Numbers Behind Every Campaign.</h2>
+                <p>Campaign metrics help marketers understand how advertising performs and where improvements may be needed.</p>
+                <p>Each metric provides a different perspective. It is important to interpret them according to the campaign objective.</p>
+                <ul class="strategy-list">
+                    <li>CTR – Click-Through Rate</li>
+                    <li>CPC – Cost Per Click</li>
+                    <li>CPM – Cost Per Thousand Impressions</li>
+                    <li>CPA – Cost Per Acquisition</li>
+                    <li>CVR – Conversion Rate</li>
+                    <li>ROAS – Return on Ad Spend</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Our Campaign Process</div>
+                <h2>A Structured Journey From Planning to Optimization.</h2>
+                <p>Each stage helps keep advertising activities connected to the campaign objective and available performance data.</p>
+            </div>
+
+            <div class="process-grid">
+                <div class="process-item">
+                    <span>STEP 01</span>
+                    <h3>Research</h3>
+                    <p>Understand the business, target audience, competition and campaign requirements.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 02</span>
+                    <h3>Plan</h3>
+                    <p>Select platforms, campaign objectives, budget allocation and creative direction.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 03</span>
+                    <h3>Launch</h3>
+                    <p>Set up advertising campaigns, tracking and the required campaign assets.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 04</span>
+                    <h3>Optimize</h3>
+                    <p>Review performance, identify opportunities and make informed campaign adjustments.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="measurement">
+        <div class="container measurement-grid">
+            <div>
+                <div class="eyebrow" style="color: var(--lime);">Performance Measurement</div>
+                <h2>Measure More Than Just Clicks.</h2>
+                <p>Clicks and impressions show how people interact with advertising, but they do not always explain whether a campaign is meeting its business objective.</p>
+                <p>For a lead generation campaign, enquiries and lead quality may matter more than traffic alone. For an online sales campaign, purchases and revenue become important measures.</p>
+            </div>
+            <div class="metric-list">
+                <div class="metric-item">
+                    <h3>CTR</h3>
+                    <p>Measures the percentage of impressions that result in clicks.</p>
+                </div>
+                <div class="metric-item">
+                    <h3>CPC</h3>
+                    <p>Measures the average cost paid for each click.</p>
+                </div>
+                <div class="metric-item">
+                    <h3>CPA</h3>
+                    <p>Measures the average cost of a defined acquisition or action.</p>
+                </div>
+                <div class="metric-item">
+                    <h3>ROAS</h3>
+                    <p>Compares revenue attributed to ads with advertising spend.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Frequently Asked Questions</div>
+                <h2>Understanding Performance Marketing.</h2>
+                <p>Learn about paid advertising, campaign measurement and performance marketing basics.</p>
+            </div>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>What is performance marketing?</h3>
+                    <p>Performance marketing is a digital advertising approach that focuses on measurable campaign actions, such as clicks, enquiries, registrations or purchases.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What is the difference between Google Ads and Meta Ads?</h3>
+                    <p>Google Ads can reach people through search intent and other Google advertising placements. Meta Ads can reach audiences across platforms such as Facebook and Instagram through audience and campaign targeting.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What is CTR in digital marketing?</h3>
+                    <p>CTR stands for Click-Through Rate. It measures the percentage of impressions that resulted in clicks. It is calculated as clicks divided by impressions, multiplied by 100.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>What is ROAS?</h3>
+                    <p>ROAS stands for Return on Ad Spend. It compares the revenue attributed to advertising with the amount spent on those ads. It is commonly used in campaigns focused on sales.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>How much budget is required for advertising?</h3>
+                    <p>The required budget depends on the industry, audience, competition, platform and campaign objective. A budget should be planned according to the business's ability to test and evaluate campaigns.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h3>Can advertising guarantee leads or sales?</h3>
+                    <p>No. Advertising results depend on factors such as the offer, audience, competition, creative quality, landing page and budget. No responsible campaign strategy can guarantee a fixed number of leads or sales.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <div class="eyebrow">Let's Plan Your Next Campaign</div>
+            <h2>Ready to Make Your Advertising More Meaningful?</h2>
+            <p>Tell us about your business, advertising goals and target audience. Let's discuss a campaign strategy based on your requirements.</p>
+            <a href="contact.html" class="primary-btn">Get in Touch with GVM ↗</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">GVM<span>.</span></div>
+                <p>Building Brands. Driving Growth. Thoughtful digital marketing solutions for businesses ready to move forward.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="seo.html">SEO</a></li>
+                    <li><a href="social-media.html">Social Media Marketing</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Ahmedabad, Gujarat, India</li>
+                    <li><a href="mailto:rajveervanzara180@gmail.com">Email GVM</a></li>
+                    <li><a href="tel:+918488997222">+91 8488997222</a></li>
+                    <li><a href="contact.html">Send an Enquiry</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All rights reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    menuBtn.addEventListener("click", function() {
+        const isOpen = navLinks.classList.toggle("show");
+        menuBtn.setAttribute("aria-expanded", isOpen);
+    });
+
+    navLinks.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("show");
+            menuBtn.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
+
+</body>
+</html>

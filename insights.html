@@ -1,0 +1,710 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Digital Marketing Insights | GVM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+    --navy: #102D59;
+    --blue: #174A87;
+    --lime: #C7F36B;
+    --white: #FFFFFF;
+    --light: #F7F8FA;
+    --text: #202631;
+    --muted: #697384;
+    --border: #E5E8ED;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.7;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+.container {
+    width: 88%;
+    max-width: 1200px;
+    margin: auto;
+}
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,0.96);
+    border-bottom: 1px solid var(--border);
+}
+.navbar {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 30px;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -2px;
+}
+.logo span {
+    color: #8DBD36;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+.nav-link {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text);
+    transition: 0.3s;
+}
+.nav-link:hover,
+.nav-link.active {
+    color: var(--blue);
+}
+.nav-cta {
+    background: var(--navy);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+.nav-cta:hover {
+    background: var(--blue);
+}
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 27px;
+    color: var(--navy);
+    cursor: pointer;
+}
+.hero {
+    background: var(--light);
+    padding: 100px 0;
+}
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+}
+.eyebrow {
+    display: inline-block;
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(42px, 5vw, 65px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+.hero h1 span {
+    color: var(--blue);
+}
+.hero p {
+    max-width: 580px;
+    color: var(--muted);
+    font-size: 17px;
+}
+.hero-image {
+    min-height: 370px;
+    background: url('https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85') center/cover;
+    border-radius: 5px;
+}
+.section {
+    padding: 90px 0;
+}
+.section-light {
+    background: var(--light);
+}
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: clamp(32px, 4vw, 45px);
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+.section-heading p {
+    color: var(--muted);
+}
+.featured-article {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 55px;
+    align-items: center;
+}
+.featured-image {
+    height: 390px;
+    overflow: hidden;
+    border-radius: 5px;
+}
+.featured-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.article-category {
+    color: var(--blue);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+}
+.featured-content h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 36px;
+    line-height: 1.25;
+    margin: 15px 0;
+}
+.featured-content p {
+    color: var(--muted);
+    margin-bottom: 22px;
+}
+.read-link {
+    color: var(--blue);
+    font-weight: 800;
+    font-size: 14px;
+    display: inline-block;
+}
+.read-link:hover {
+    text-decoration: underline;
+}
+.article-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+.article-card {
+    background: white;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+.article-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--blue);
+}
+.article-image {
+    height: 210px;
+    overflow: hidden;
+}
+.article-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s;
+}
+.article-card:hover .article-image img {
+    transform: scale(1.04);
+}
+.article-content {
+    padding: 25px;
+}
+.article-content h3 {
+    color: var(--navy);
+    font-size: 19px;
+    line-height: 1.4;
+    margin: 10px 0;
+}
+.article-content p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+.article-meta {
+    color: var(--muted);
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+.topic-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+.topic-item {
+    padding: 25px;
+    border-top: 3px solid var(--lime);
+    background: white;
+}
+.topic-item h3 {
+    color: var(--navy);
+    margin-bottom: 10px;
+}
+.topic-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+.newsletter {
+    background: var(--navy);
+    padding: 65px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+    color: white;
+}
+.newsletter h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    line-height: 1.2;
+}
+.newsletter p {
+    color: #D4DCE8;
+    margin-top: 12px;
+}
+.newsletter-note {
+    border-left: 3px solid var(--lime);
+    padding-left: 20px;
+}
+.newsletter-note p {
+    font-size: 14px;
+}
+.cta {
+    background: var(--light);
+    padding: 75px 0;
+}
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+.cta h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 38px;
+    line-height: 1.2;
+    max-width: 650px;
+}
+.cta p {
+    color: var(--muted);
+    margin-top: 12px;
+}
+.cta-btn {
+    display: inline-block;
+    padding: 15px 25px;
+    background: var(--navy);
+    color: white;
+    font-weight: 800;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+.cta-btn:hover {
+    background: var(--blue);
+}
+.footer {
+    background: #0B2040;
+    color: white;
+    padding: 65px 0 25px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 45px;
+}
+.footer-logo {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+.footer-logo span {
+    color: var(--lime);
+}
+.footer p {
+    color: #B9C5D5;
+    font-size: 14px;
+    margin-top: 15px;
+    max-width: 340px;
+}
+.footer h4 {
+    margin-bottom: 18px;
+}
+.footer-links {
+    list-style: none;
+}
+.footer-links li {
+    margin: 10px 0;
+}
+.footer-links a {
+    color: #B9C5D5;
+    font-size: 14px;
+}
+.footer-links a:hover {
+    color: var(--lime);
+}
+.footer-bottom {
+    border-top: 1px solid #30415B;
+    padding-top: 22px;
+    color: #B9C5D5;
+    font-size: 13px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+@media (max-width: 950px) {
+    .nav-links {
+        gap: 15px;
+    }
+    .article-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .topic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+@media (max-width: 760px) {
+    .container {
+        width: 90%;
+    }
+    .navbar {
+        min-height: 72px;
+    }
+    .menu-btn {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px 5%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 18px;
+    }
+    .nav-links.show {
+        display: flex;
+    }
+    .nav-cta {
+        display: none;
+    }
+    .hero {
+        padding: 70px 0;
+    }
+    .hero-grid,
+    .featured-article,
+    .newsletter {
+        grid-template-columns: 1fr;
+    }
+    .hero-image {
+        min-height: 270px;
+    }
+    .section {
+        padding: 70px 0;
+    }
+    .featured-image {
+        height: 270px;
+    }
+    .article-grid {
+        grid-template-columns: 1fr;
+    }
+    .newsletter {
+        padding: 35px 25px;
+    }
+    .cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .cta h2 {
+        font-size: 32px;
+    }
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 35px;
+    }
+    .footer-grid > div:first-child {
+        grid-column: 1 / -1;
+    }
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+@media (max-width: 450px) {
+    .topic-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+    .footer-grid > div:first-child {
+        grid-column: auto;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="insights.html" class="nav-link active">Insights</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="container hero-grid">
+        <div>
+            <span class="eyebrow">GVM Insights</span>
+            <h1>Ideas That Help You Understand <span>Digital Growth.</span></h1>
+            <p>Explore practical explanations, digital marketing concepts and useful knowledge about building a stronger online presence.</p>
+        </div>
+        <div class="hero-image"></div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container featured-article">
+        <div class="featured-image">
+            <img src="https://images.unsplash.com/photo-1432888622747-4eb9a8efeb07?auto=format&fit=crop&w=1100&q=85" alt="Digital marketing planning and analysis">
+        </div>
+        <div class="featured-content">
+            <span class="article-category">Digital Marketing Basics</span>
+            <h2>Understanding the Role of Digital Marketing in Modern Business.</h2>
+            <p>Digital marketing includes the online channels and methods businesses use to communicate with audiences. Learn how search engines, social platforms, websites and online advertising fit together.</p>
+            <a href="#articles" class="read-link">Explore Articles ↗</a>
+        </div>
+    </div>
+</section>
+
+<section class="section section-light" id="articles">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Latest Knowledge</span>
+            <h2>Explore Digital Marketing Topics.</h2>
+            <p>Learn the meaning, purpose and practical role of important digital marketing concepts.</p>
+        </div>
+
+        <div class="article-grid">
+            <article class="article-card">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?auto=format&fit=crop&w=900&q=85" alt="Search engine optimization concept">
+                </div>
+                <div class="article-content">
+                    <span class="article-category">SEO</span>
+                    <div class="article-meta">Search Engine Optimization</div>
+                    <h3>What Is SEO and How Does It Work?</h3>
+                    <p>Understand how search engines discover, organize and display website content in search results.</p>
+                    <a href="seo.html" class="read-link">Explore SEO ↗</a>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?auto=format&fit=crop&w=900&q=85" alt="Social media platforms on a screen">
+                </div>
+                <div class="article-content">
+                    <span class="article-category">Social Media</span>
+                    <div class="article-meta">Social Media Marketing</div>
+                    <h3>Understanding Social Media Marketing.</h3>
+                    <p>Learn how businesses use social platforms for communication, content distribution and community engagement.</p>
+                    <a href="social-media.html" class="read-link">Explore Social Media ↗</a>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=85" alt="Marketing analytics dashboard">
+                </div>
+                <div class="article-content">
+                    <span class="article-category">Analytics</span>
+                    <div class="article-meta">Marketing Measurement</div>
+                    <h3>Important Digital Marketing Metrics Explained.</h3>
+                    <p>Explore metrics such as CTR, CPC, CPM, CPA and ROAS and understand what each one measures.</p>
+                    <a href="performance-marketing.html" class="read-link">Explore Metrics ↗</a>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image">
+                    <img src="https://www.meridian.net.in/blog/wp-content/uploads/2019/12/web-design-1-scaled.jpg" alt="Website analytics on a laptop">
+                </div>
+                <div class="article-content">
+                    <span class="article-category">Web Development</span>
+                    <div class="article-meta">Website Fundamentals</div>
+                    <h3>Why Does a Business Need a Website?</h3>
+                    <p>Understand the role of a website in business communication, online information and customer enquiries.</p>
+                    <a href="web-development.html" class="read-link">Explore Web Development ↗</a>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image">
+                    <img src="https://wininlifeacademy.com/wp-content/uploads/2026/08/image-1.webp" alt="Digital advertising performance data">
+                </div>
+                <div class="article-content">
+                    <span class="article-category">Paid Advertising</span>
+                    <div class="article-meta">Performance Marketing</div>
+                    <h3>Google Ads vs Meta Ads: Key Differences.</h3>
+                    <p>Learn how search-based advertising differs from social platform advertising and audience discovery.</p>
+                    <a href="performance-marketing.html" class="read-link">Explore Advertising ↗</a>
+                </div>
+            </article>
+
+            <article class="article-card">
+                <div class="article-image">
+                    <img src="https://images.unsplash.com/photo-1553877522-43269d4ea984?auto=format&fit=crop&w=900&q=85" alt="Marketing strategy discussion">
+                </div>
+                <div class="article-content">
+                    <span class="article-category">Strategy</span>
+                    <div class="article-meta">Business Planning</div>
+                    <h3>What Is a Digital Marketing Strategy?</h3>
+                    <p>Understand how objectives, audience research, channel selection and measurement shape a marketing plan.</p>
+                    <a href="services.html" class="read-link">Explore Our Services ↗</a>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+        <div class="section-heading">
+            <span class="eyebrow">Knowledge Areas</span>
+            <h2>What You Can Learn Here.</h2>
+            <p>Our insights focus on explaining digital marketing topics in a simple and structured way.</p>
+        </div>
+        <div class="topic-grid">
+            <div class="topic-item">
+                <h3>Search Marketing</h3>
+                <p>SEO, keywords, search intent, local search and website visibility.</p>
+            </div>
+            <div class="topic-item">
+                <h3>Social Media</h3>
+                <p>Content formats, audience engagement, platform selection and planning.</p>
+            </div>
+            <div class="topic-item">
+                <h3>Paid Advertising</h3>
+                <p>Campaign objectives, audience targeting, ad formats and performance metrics.</p>
+            </div>
+            <div class="topic-item">
+                <h3>Websites</h3>
+                <p>Website structure, user experience, responsive design and basic SEO.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section section-light">
+    <div class="container">
+        <div class="newsletter">
+            <div>
+                <span class="eyebrow" style="color: var(--lime);">Stay Curious</span>
+                <h2>Keep Learning. Keep Exploring.</h2>
+                <p>Build your understanding of digital marketing through practical concepts and useful information.</p>
+            </div>
+            <div class="newsletter-note">
+                <p>New articles and educational resources can be added here as GVM's knowledge library grows. For questions about a topic or service, get in touch with our team.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container cta-inner">
+        <div>
+            <h2>Have a Digital Marketing Question?</h2>
+            <p>Let's discuss your business requirements and explore the right digital approach.</p>
+        </div>
+        <a href="contact.html" class="cta-btn">Contact GVM ↗</a>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">GVM<span>.</span></a>
+                <p>Building Brands. Driving Growth. Thoughtful digital solutions for businesses looking to build a stronger online presence.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="insights.html">Insights</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Our Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media.html">Social Media Marketing</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All rights reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+menuBtn.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("show");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+</script>
+
+</body>
+</html>
