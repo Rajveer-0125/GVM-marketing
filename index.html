@@ -1,0 +1,975 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GVM | Digital Marketing & Web Solutions</title>
+<meta name="description" content="GVM helps businesses grow through digital marketing, SEO, social media, performance marketing and website development.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --navy: #102D59;
+    --blue: #174A87;
+    --lime: #C7F36B;
+    --white: #FFFFFF;
+    --offwhite: #F7F8FA;
+    --text: #202631;
+    --muted: #697384;
+    --border: #E5E8ED;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--white);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+}
+
+.container {
+    width: min(1200px, 90%);
+    margin: auto;
+}
+
+.header {
+    background: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: var(--navy);
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.logo span {
+    color: #8EBE38;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #303846;
+    transition: .3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--blue);
+}
+
+.nav-cta {
+    background: var(--navy);
+    color: white;
+    padding: 13px 22px;
+    border-radius: 4px;
+    font-size: 13px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.nav-cta:hover {
+    background: var(--blue);
+}
+
+.menu-btn {
+    display: none;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+    font-size: 27px;
+    color: var(--navy);
+}
+
+.hero {
+    min-height: 610px;
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 50px;
+    padding: 75px 0;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 5.2vw, 68px);
+    line-height: 1.13;
+    letter-spacing: -2px;
+    color: #111923;
+    max-width: 650px;
+}
+
+.hero h1 span {
+    color: var(--blue);
+}
+
+.hero-description {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 510px;
+    margin: 25px 0 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--navy);
+    color: white;
+    padding: 15px 26px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    transition: .3s;
+}
+
+.primary-btn:hover {
+    background: var(--blue);
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    font-size: 14px;
+    color: var(--navy);
+    font-weight: 700;
+    border-bottom: 2px solid var(--lime);
+    padding-bottom: 5px;
+}
+
+.hero-visual {
+    position: relative;
+    min-height: 420px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #F0F4F9;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.hero-visual img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 22px;
+    left: 22px;
+    background: white;
+    padding: 17px 21px;
+    max-width: 240px;
+    border-left: 4px solid var(--lime);
+    box-shadow: 0 8px 30px #14243A15;
+}
+
+.hero-note strong {
+    display: block;
+    color: var(--navy);
+    font-size: 15px;
+}
+
+.hero-note small {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.trust-strip {
+    background: var(--navy);
+    color: white;
+    padding: 26px 0;
+}
+
+.trust-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.trust-inner p {
+    font-size: 13px;
+    color: #DCE6F3;
+    font-weight: 600;
+}
+
+.trust-inner strong {
+    color: var(--lime);
+    font-size: 16px;
+}
+
+.section {
+    padding: 95px 0;
+}
+
+.section-heading {
+    max-width: 700px;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    color: #152238;
+    margin-bottom: 16px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 43px;
+    line-height: 1.2;
+    color: var(--navy);
+    margin-bottom: 22px;
+}
+
+.about-content p {
+    color: var(--muted);
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--navy);
+    font-weight: 700;
+    margin-top: 12px;
+    border-bottom: 2px solid var(--lime);
+    padding-bottom: 5px;
+}
+
+.services-section {
+    background: var(--offwhite);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    border: 1px solid var(--border);
+    padding: 30px 23px;
+    transition: .3s;
+}
+
+.service-card:hover {
+    border-color: var(--navy);
+    transform: translateY(-5px);
+}
+
+.service-number {
+    color: #8EBE38;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.service-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin: 24px 0 12px;
+}
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+    min-height: 90px;
+}
+
+.service-card a {
+    display: inline-block;
+    margin-top: 20px;
+    color: var(--blue);
+    font-weight: 700;
+    font-size: 13px;
+}
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+}
+
+.industry {
+    background: white;
+    padding: 32px;
+}
+
+.industry h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.industry p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.why-section {
+    background: var(--navy);
+    color: white;
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 70px;
+}
+
+.why-section .section-heading h2 {
+    color: white;
+}
+
+.why-section .section-heading p {
+    color: #D0D9E6;
+}
+
+.why-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.why-item {
+    border-top: 1px solid #FFFFFF40;
+    padding-top: 20px;
+}
+
+.why-item h3 {
+    color: var(--lime);
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+.why-item p {
+    color: #D0D9E6;
+    font-size: 14px;
+}
+
+.work-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+}
+
+.work-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    display: block;
+}
+
+.work-card h3 {
+    color: var(--navy);
+    margin-top: 17px;
+    font-size: 19px;
+}
+
+.work-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.process-section {
+    background: var(--offwhite);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.process-item {
+    border-top: 3px solid var(--lime);
+    padding-top: 20px;
+}
+
+.process-item span {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.process-item h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin: 13px 0;
+}
+
+.process-item p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.cta-section {
+    background: #EFF4FA;
+    padding: 75px 0;
+}
+
+.cta-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.cta-inner h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--navy);
+    font-size: 40px;
+    line-height: 1.2;
+    max-width: 650px;
+}
+
+.cta-inner p {
+    color: var(--muted);
+    margin-top: 12px;
+}
+
+.footer {
+    background: #10223D;
+    color: white;
+    padding: 65px 0 25px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 45px;
+}
+
+.footer-logo {
+    color: white;
+    font-size: 32px;
+    font-weight: 800;
+}
+
+.footer-logo span {
+    color: var(--lime);
+}
+
+.footer p {
+    color: #C5D0DE;
+    font-size: 14px;
+    margin-top: 15px;
+    max-width: 280px;
+}
+
+.footer h3 {
+    font-size: 15px;
+    margin-bottom: 19px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #C5D0DE;
+    font-size: 13px;
+}
+
+.footer-links a:hover {
+    color: var(--lime);
+}
+
+.footer-bottom {
+    border-top: 1px solid #FFFFFF25;
+    padding-top: 22px;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    color: #C5D0DE;
+    font-size: 12px;
+}
+
+@media(max-width: 1000px) {
+    .nav-links {
+        gap: 16px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media(max-width: 760px) {
+    .navbar {
+        height: 72px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-cta {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 25px 5%;
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .nav-links.show {
+        display: flex;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 55px 0;
+        gap: 35px;
+    }
+
+    .hero-visual {
+        min-height: 300px;
+    }
+
+    .hero-visual img {
+        height: 300px;
+    }
+
+    .about-grid,
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .industries-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .cta-inner {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+    }
+}
+
+@media(max-width: 480px) {
+    .services-grid,
+    .industries-grid,
+    .why-list,
+    .work-grid,
+    .process-grid,
+    .footer-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 65px 0;
+    }
+
+    .about-content h2,
+    .cta-inner h2 {
+        font-size: 33px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .trust-inner {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<main>
+<section class="container hero">
+    <div>
+        <div class="eyebrow">Digital Marketing & Web Solutions</div>
+        <h1>Build a Stronger Brand. <span>Grow With Purpose.</span></h1>
+        <p class="hero-description">We help businesses build their digital presence through thoughtful marketing, creative communication and effective website solutions.</p>
+        <div class="hero-buttons">
+            <a href="contact.html" class="primary-btn">Discuss Your Project ↗</a>
+            <a href="services.html" class="secondary-btn">Explore Our Services</a>
+        </div>
+    </div>
+    <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Professional business workspace">
+        <div class="hero-note">
+            <strong>Building Brands. Driving Growth.</strong>
+            <small>Digital solutions for ambitious businesses.</small>
+        </div>
+    </div>
+</section>
+
+<section class="trust-strip">
+    <div class="container trust-inner">
+        <p>One digital partner for your business growth.</p>
+        <strong>Strategy</strong>
+        <strong>Creativity</strong>
+        <strong>Technology</strong>
+        <strong>Performance</strong>
+    </div>
+</section>
+
+<section class="section container">
+    <div class="about-grid">
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85" alt="Team collaborating on a business project">
+        </div>
+        <div class="about-content">
+            <div class="eyebrow">About GVM</div>
+            <h2>Ideas That Connect. Strategies That Move Businesses Forward.</h2>
+            <p>At GVM, we bring digital marketing and web solutions together to help businesses communicate clearly, connect with their audience and build a stronger online presence.</p>
+            <p>Our approach starts with understanding your business, identifying opportunities and creating practical digital strategies around your goals.</p>
+            <a href="about.html" class="text-link">Discover GVM →</a>
+        </div>
+    </div>
+</section>
+
+<section class="section services-section">
+    <div class="container">
+        <div class="section-heading">
+            <div class="eyebrow">What We Do</div>
+            <h2>Digital Services Designed Around Your Business.</h2>
+            <p>From building visibility to creating digital experiences, our services support different stages of your business journey.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <span class="service-number">01 / SEARCH</span>
+                <h3>Search Engine Optimisation</h3>
+                <p>Improve search visibility, strengthen your website structure and reach audiences looking for your services.</p>
+                <a href="seo.html">Explore SEO →</a>
+            </div>
+            <div class="service-card">
+                <span class="service-number">02 / SOCIAL</span>
+                <h3>Social Media Marketing</h3>
+                <p>Build a consistent brand voice through content planning, creative communication and social media management.</p>
+                <a href="social-media.html">Explore Social Media →</a>
+            </div>
+            <div class="service-card">
+                <span class="service-number">03 / ADVERTISING</span>
+                <h3>Performance Marketing</h3>
+                <p>Plan and manage advertising campaigns with audience research, conversion tracking and performance analysis.</p>
+                <a href="performance-marketing.html">Explore Advertising →</a>
+            </div>
+            <div class="service-card">
+                <span class="service-number">04 / DIGITAL</span>
+                <h3>Website Development</h3>
+                <p>Create responsive, user-friendly websites that present your business and make it easier for customers to connect.</p>
+                <a href="web-development.html">Explore Web Design →</a>
+            </div>
+        </div>
+        <a href="services.html" class="text-link">View All Services →</a>
+    </div>
+</section>
+
+<section class="section container">
+    <div class="section-heading">
+        <div class="eyebrow">Industries We Serve</div>
+        <h2>Different Industries. Different Digital Needs.</h2>
+        <p>We shape digital communication around the audience, objectives and requirements of each business.</p>
+    </div>
+    <div class="industries-grid">
+        <div class="industry">
+            <h3>Real Estate</h3>
+            <p>Digital visibility, property campaigns and enquiry-focused experiences.</p>
+        </div>
+        <div class="industry">
+            <h3>Education</h3>
+            <p>Digital communication and campaign strategies for educational organisations.</p>
+        </div>
+        <div class="industry">
+            <h3>Retail & E-commerce</h3>
+            <p>Online brand presentation, product visibility and customer engagement.</p>
+        </div>
+        <div class="industry">
+            <h3>Healthcare</h3>
+            <p>Clear digital information and accessible online experiences.</p>
+        </div>
+        <div class="industry">
+            <h3>Professional Services</h3>
+            <p>Credible digital presence for consultants and service businesses.</p>
+        </div>
+        <div class="industry">
+            <h3>Hospitality</h3>
+            <p>Brand storytelling and digital communication for hospitality businesses.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section why-section">
+    <div class="container why-grid">
+        <div class="section-heading">
+            <div class="eyebrow" style="color:#C7F36B;">The GVM Approach</div>
+            <h2>A Clear Process. Thoughtful Execution.</h2>
+            <p>Good digital work begins with understanding. We focus on building solutions around your business instead of using the same approach for everyone.</p>
+        </div>
+        <div class="why-list">
+            <div class="why-item">
+                <h3>Business Understanding</h3>
+                <p>We start by learning about your business, audience and objectives.</p>
+            </div>
+            <div class="why-item">
+                <h3>Purposeful Strategy</h3>
+                <p>We plan activities that support your specific marketing priorities.</p>
+            </div>
+            <div class="why-item">
+                <h3>Creative Thinking</h3>
+                <p>We develop clear and consistent communication for your brand.</p>
+            </div>
+            <div class="why-item">
+                <h3>Continuous Improvement</h3>
+                <p>We review performance and identify opportunities to improve.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="section container">
+    <div class="section-heading">
+        <div class="eyebrow">Selected Work</div>
+        <h2>Creative Thinking Meets Digital Execution.</h2>
+        <p>Explore selected creative concepts and project presentations across digital marketing and web design.</p>
+    </div>
+    <div class="work-grid">
+        <div class="work-card">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=85" alt="Digital analytics dashboard">
+            <h3>Digital Strategy & Marketing</h3>
+            <p>Campaign planning, digital communication and performance insights.</p>
+        </div>
+        <div class="work-card">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=85" alt="Website design displayed on a computer">
+            <h3>Website Design & Development</h3>
+            <p>Modern digital experiences built around usability and brand identity.</p>
+        </div>
+    </div>
+    <a href="portfolio.html" class="text-link">Explore Portfolio →</a>
+</section>
+
+<section class="section process-section">
+    <div class="container">
+        <div class="section-heading">
+            <div class="eyebrow">How We Work</div>
+            <h2>From First Conversation to Digital Execution.</h2>
+            <p>A structured process keeps every project focused, organised and aligned with its objectives.</p>
+        </div>
+        <div class="process-grid">
+            <div class="process-item">
+                <span>STEP 01</span>
+                <h3>Understand</h3>
+                <p>We learn about your business, audience, challenges and goals.</p>
+            </div>
+            <div class="process-item">
+                <span>STEP 02</span>
+                <h3>Plan</h3>
+                <p>We identify priorities and prepare a suitable project strategy.</p>
+            </div>
+            <div class="process-item">
+                <span>STEP 03</span>
+                <h3>Execute</h3>
+                <p>We create and implement the agreed digital solutions.</p>
+            </div>
+            <div class="process-item">
+                <span>STEP 04</span>
+                <h3>Improve</h3>
+                <p>We review the work and identify opportunities for improvement.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta-section">
+    <div class="container cta-inner">
+        <div>
+            <div class="eyebrow">Let's Work Together</div>
+            <h2>Have a Business Goal in Mind?</h2>
+            <p>Let's discuss how the right digital approach can support your next step.</p>
+        </div>
+        <a href="contact.html" class="primary-btn">Start a Conversation ↗</a>
+    </div>
+</section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <a href="index.html" class="footer-logo">GVM<span>.</span></a>
+                <p>Building Brands. Driving Growth. Digital marketing and web solutions for businesses ready to move forward.</p>
+            </div>
+            <div>
+                <h3>Explore</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="insights.html">Insights</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="seo.html">SEO</a></li>
+                    <li><a href="social-media.html">Social Media</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Web Development</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Get In Touch</h3>
+                <ul class="footer-links">
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="contact.html">Discuss a Project</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All Rights Reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const navLinks = document.getElementById("navLinks");
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+menuBtn.addEventListener("click", function() {
+    const isOpen = navLinks.classList.toggle("show");
+    menuBtn.setAttribute("aria-expanded", isOpen);
+});
+
+navLinks.querySelectorAll("a").forEach(function(link) {
+    link.addEventListener("click", function() {
+        navLinks.classList.remove("show");
+        menuBtn.setAttribute("aria-expanded", "false");
+    });
+});
+</script>
+
+</body>
+</html>

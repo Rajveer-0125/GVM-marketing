@@ -1,0 +1,984 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEO Services | GVM - Building Brands. Driving Growth.</title>
+    <meta name="description" content="Explore GVM SEO services in Ahmedabad, including technical SEO, on-page SEO, keyword research, local SEO and content optimization.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --navy: #102D59;
+            --blue: #174A87;
+            --lime: #C7F36B;
+            --white: #FFFFFF;
+            --offwhite: #F7F8FA;
+            --text: #202631;
+            --muted: #697384;
+            --border: #E5E8ED;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: var(--text);
+            background: var(--white);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .header {
+            background: var(--white);
+            border-bottom: 1px solid var(--border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            min-height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: 800;
+            color: var(--navy);
+            letter-spacing: -2px;
+        }
+
+        .logo span {
+            color: #8DBD36;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-link {
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--text);
+            transition: 0.3s;
+        }
+
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--blue);
+        }
+
+        .nav-cta {
+            background: var(--navy);
+            color: var(--white);
+            padding: 12px 22px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .nav-cta:hover {
+            background: var(--blue);
+        }
+
+        .menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 27px;
+            color: var(--navy);
+            cursor: pointer;
+        }
+
+        .hero {
+            background: var(--offwhite);
+            padding: 95px 0;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.1fr 0.9fr;
+            gap: 65px;
+            align-items: center;
+        }
+
+        .eyebrow {
+            color: var(--blue);
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            font-size: 12px;
+            font-weight: 800;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(40px, 5vw, 62px);
+            line-height: 1.15;
+            color: var(--navy);
+            margin-bottom: 24px;
+            max-width: 650px;
+        }
+
+        .hero h1 span {
+            color: var(--blue);
+        }
+
+        .hero-text {
+            font-size: 17px;
+            color: var(--muted);
+            max-width: 570px;
+            margin-bottom: 32px;
+        }
+
+        .primary-btn {
+            display: inline-block;
+            background: var(--navy);
+            color: var(--white);
+            padding: 15px 25px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .primary-btn:hover {
+            background: var(--blue);
+            transform: translateY(-2px);
+        }
+
+        .secondary-btn {
+            display: inline-block;
+            color: var(--navy);
+            border: 1px solid var(--navy);
+            padding: 14px 24px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: 700;
+            margin-left: 12px;
+            transition: 0.3s;
+        }
+
+        .secondary-btn:hover {
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image img {
+            width: 100%;
+            height: 420px;
+            object-fit: cover;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .image-note {
+            position: absolute;
+            bottom: 20px;
+            left: -25px;
+            background: var(--lime);
+            color: var(--navy);
+            padding: 18px 24px;
+            font-weight: 800;
+            border-radius: 4px;
+        }
+
+        .intro {
+            padding: 100px 0;
+        }
+
+        .section-heading {
+            max-width: 750px;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(32px, 4vw, 44px);
+            color: var(--navy);
+            line-height: 1.2;
+            margin-bottom: 18px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            font-size: 16px;
+        }
+
+        .intro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 65px;
+            align-items: start;
+        }
+
+        .intro-content h3 {
+            color: var(--navy);
+            font-size: 23px;
+            margin-bottom: 15px;
+        }
+
+        .intro-content p {
+            color: var(--muted);
+            margin-bottom: 18px;
+        }
+
+        .intro-points {
+            border-top: 1px solid var(--border);
+        }
+
+        .intro-point {
+            display: flex;
+            gap: 18px;
+            padding: 18px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .point-number {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .intro-point h4 {
+            color: var(--navy);
+            font-size: 16px;
+            margin-bottom: 4px;
+        }
+
+        .intro-point p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .services {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0 50px;
+        }
+
+        .service-item {
+            padding: 30px 0;
+            border-top: 1px solid var(--border);
+        }
+
+        .service-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+        }
+
+        .service-number {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 14px;
+        }
+
+        .service-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--lime);
+            color: var(--navy);
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            font-size: 20px;
+            font-weight: 800;
+        }
+
+        .service-item h3 {
+            color: var(--navy);
+            font-size: 21px;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 15px;
+        }
+
+        .service-item ul {
+            padding-left: 18px;
+            color: var(--text);
+            font-size: 14px;
+        }
+
+        .service-item li {
+            margin-bottom: 6px;
+        }
+
+        .process {
+            padding: 100px 0;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .process-item {
+            border-top: 3px solid var(--lime);
+            padding-top: 22px;
+        }
+
+        .process-item span {
+            color: var(--blue);
+            font-weight: 800;
+            font-size: 13px;
+        }
+
+        .process-item h3 {
+            color: var(--navy);
+            margin: 12px 0;
+            font-size: 19px;
+        }
+
+        .process-item p {
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .local-seo {
+            padding: 90px 0;
+            background: var(--navy);
+            color: var(--white);
+        }
+
+        .local-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .local-seo .eyebrow {
+            color: var(--lime);
+        }
+
+        .local-seo h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 39px;
+            line-height: 1.2;
+            margin-bottom: 20px;
+        }
+
+        .local-seo p {
+            color: #D4DDEA;
+            margin-bottom: 18px;
+        }
+
+        .local-list {
+            list-style: none;
+        }
+
+        .local-list li {
+            padding: 13px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.18);
+            color: var(--white);
+        }
+
+        .local-list li::before {
+            content: "✓";
+            color: var(--lime);
+            font-weight: 800;
+            margin-right: 12px;
+        }
+
+        .faq {
+            padding: 100px 0;
+            background: var(--offwhite);
+        }
+
+        .faq-list {
+            max-width: 850px;
+        }
+
+        .faq-item {
+            padding: 24px 0;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .faq-item h3 {
+            color: var(--navy);
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .faq-item p {
+            color: var(--muted);
+            font-size: 15px;
+        }
+
+        .cta {
+            padding: 85px 0;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--navy);
+            font-size: clamp(32px, 4vw, 45px);
+            margin-bottom: 18px;
+        }
+
+        .cta p {
+            max-width: 600px;
+            margin: 0 auto 28px;
+            color: var(--muted);
+        }
+
+        .footer {
+            background: #0B2142;
+            color: var(--white);
+            padding: 65px 0 25px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.5fr 1fr 1fr 1fr;
+            gap: 45px;
+            padding-bottom: 45px;
+        }
+
+        .footer-logo {
+            font-size: 32px;
+            font-weight: 800;
+            letter-spacing: -2px;
+            margin-bottom: 12px;
+        }
+
+        .footer-logo span {
+            color: var(--lime);
+        }
+
+        .footer p {
+            color: #C3CDDA;
+            font-size: 14px;
+            max-width: 290px;
+        }
+
+        .footer h4 {
+            font-size: 15px;
+            margin-bottom: 18px;
+        }
+
+        .footer ul {
+            list-style: none;
+        }
+
+        .footer li {
+            margin-bottom: 11px;
+            color: #C3CDDA;
+            font-size: 14px;
+        }
+
+        .footer a:hover {
+            color: var(--lime);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 22px;
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            color: #C3CDDA;
+            font-size: 13px;
+        }
+
+        @media (max-width: 950px) {
+            .nav-links {
+                gap: 15px;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .local-grid {
+                gap: 35px;
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .footer-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 700px) {
+            .navbar {
+                min-height: 72px;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .nav-cta {
+                display: none;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                width: 100%;
+                background: var(--white);
+                padding: 20px 5%;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 18px;
+                border-bottom: 1px solid var(--border);
+            }
+
+            .nav-links.show {
+                display: flex;
+            }
+
+            .hero {
+                padding: 65px 0;
+            }
+
+            .hero-grid,
+            .intro-grid,
+            .local-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-image img {
+                height: 300px;
+            }
+
+            .image-note {
+                left: 10px;
+                bottom: 10px;
+            }
+
+            .intro,
+            .services,
+            .process,
+            .faq {
+                padding: 70px 0;
+            }
+
+            .service-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process-grid {
+                grid-template-columns: 1fr;
+                gap: 35px;
+            }
+
+            .local-seo {
+                padding: 70px 0;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+                gap: 35px 20px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+            }
+
+            .secondary-btn {
+                margin: 12px 0 0;
+            }
+        }
+
+        @media (max-width: 420px) {
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header class="header">
+    <nav class="navbar container">
+        <a href="index.html" class="logo">GVM<span>.</span></a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li><a href="about.html" class="nav-link">About</a></li>
+            <li><a href="services.html" class="nav-link active">Services</a></li>
+            <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+            <li><a href="insights.html" class="nav-link">Insights</a></li>
+            <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="nav-cta">Let's Talk ↗</a>
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </nav>
+</header>
+
+<main>
+    <section class="hero">
+        <div class="container hero-grid">
+            <div>
+                <div class="eyebrow">Search Engine Optimization</div>
+                <h1>Make Your Business Easier to <span>Find Online.</span></h1>
+                <p class="hero-text">A strong SEO foundation helps your website reach relevant audiences, improve search visibility and create better opportunities for your business.</p>
+                <a href="contact.html" class="primary-btn">Discuss Your SEO Goals ↗</a>
+                <a href="#seo-services" class="secondary-btn">Explore SEO Services</a>
+            </div>
+            <div class="hero-image">
+                <img src="https://webneel.com/wnet/image/11-2016/seo-factors.jpg">
+            </div>
+        </div>
+    </section>
+
+    <section class="intro">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">SEO That Starts With Strategy</div>
+                <h2>Search Visibility Is More Than Just Ranking on Google.</h2>
+                <p>Search engine optimization is the process of improving a website so search engines can understand its content and users can discover relevant information more easily.</p>
+            </div>
+            <div class="intro-grid">
+                <div class="intro-content">
+                    <h3>Build a Better Search Experience</h3>
+                    <p>SEO combines technical improvements, useful content, relevant keywords and a well-organized website. Each element supports the overall experience of people visiting your website.</p>
+                    <p>At GVM, the approach begins with understanding your business, audience and website before planning SEO activities.</p>
+                    <a href="contact.html" class="primary-btn">Start a Conversation ↗</a>
+                </div>
+                <div class="intro-points">
+                    <div class="intro-point">
+                        <span class="point-number">01</span>
+                        <div>
+                            <h4>Relevant Search Traffic</h4>
+                            <p>Connect your website with people searching for related products, services or information.</p>
+                        </div>
+                    </div>
+                    <div class="intro-point">
+                        <span class="point-number">02</span>
+                        <div>
+                            <h4>Better Website Structure</h4>
+                            <p>Make website pages easier to navigate and understand.</p>
+                        </div>
+                    </div>
+                    <div class="intro-point">
+                        <span class="point-number">03</span>
+                        <div>
+                            <h4>Useful Website Content</h4>
+                            <p>Publish relevant information that answers real audience questions.</p>
+                        </div>
+                    </div>
+                    <div class="intro-point">
+                        <span class="point-number">04</span>
+                        <div>
+                            <h4>Long-Term Improvement</h4>
+                            <p>Use performance data to identify opportunities and refine the strategy over time.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="seo-services">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Our SEO Services</div>
+                <h2>Practical SEO Solutions for Your Website.</h2>
+                <p>Different websites have different search requirements. Our SEO services cover the key areas that contribute to a well-optimized website.</p>
+            </div>
+            <div class="service-grid">
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">01 / ON-PAGE SEO</span>
+                        <span class="service-icon">↗</span>
+                    </div>
+                    <h3>On-Page SEO</h3>
+                    <p>Improve individual website pages so their content, structure and relevance are easier for search engines and visitors to understand.</p>
+                    <ul>
+                        <li>Title tags and meta descriptions</li>
+                        <li>Heading structure and page content</li>
+                        <li>Internal linking improvements</li>
+                        <li>Image alt text and optimization</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">02 / TECHNICAL SEO</span>
+                        <span class="service-icon">⌘</span>
+                    </div>
+                    <h3>Technical SEO</h3>
+                    <p>Review the technical foundation of your website to help search engines crawl, understand and index important pages.</p>
+                    <ul>
+                        <li>Website crawlability and indexing</li>
+                        <li>Mobile-friendly experience</li>
+                        <li>Page speed and performance review</li>
+                        <li>XML sitemap and robots.txt review</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">03 / LOCAL SEO</span>
+                        <span class="service-icon">◎</span>
+                    </div>
+                    <h3>Local SEO</h3>
+                    <p>Improve your business's presence in relevant local searches and help nearby customers find accurate business information.</p>
+                    <ul>
+                        <li>Google Business Profile optimization</li>
+                        <li>Local keyword research</li>
+                        <li>Business information consistency</li>
+                        <li>Local content and location pages</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">04 / KEYWORD RESEARCH</span>
+                        <span class="service-icon">⌕</span>
+                    </div>
+                    <h3>Keyword Research</h3>
+                    <p>Understand what your audience searches for and identify relevant search terms for your website and content strategy.</p>
+                    <ul>
+                        <li>Search intent analysis</li>
+                        <li>Keyword opportunities</li>
+                        <li>Competitor keyword research</li>
+                        <li>Keyword mapping for website pages</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">05 / CONTENT SEO</span>
+                        <span class="service-icon">✎</span>
+                    </div>
+                    <h3>Content Optimization</h3>
+                    <p>Make website content more useful, organized and relevant to the questions your potential customers are asking.</p>
+                    <ul>
+                        <li>Website content planning</li>
+                        <li>Blog and article optimization</li>
+                        <li>Content gap analysis</li>
+                        <li>Search intent alignment</li>
+                    </ul>
+                </div>
+
+                <div class="service-item">
+                    <div class="service-top">
+                        <span class="service-number">06 / SEO REPORTING</span>
+                        <span class="service-icon">▤</span>
+                    </div>
+                    <h3>SEO Analysis & Reporting</h3>
+                    <p>Track relevant website and search performance indicators to understand progress and identify areas for improvement.</p>
+                    <ul>
+                        <li>Google Search Console review</li>
+                        <li>Organic traffic analysis</li>
+                        <li>Keyword visibility tracking</li>
+                        <li>Performance reports and insights</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="process">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">How We Work</div>
+                <h2>A Clear Process for Better SEO Decisions.</h2>
+                <p>SEO needs research, consistency and ongoing analysis. Our process keeps the work organized around your business objectives.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-item">
+                    <span>STEP 01</span>
+                    <h3>Understand</h3>
+                    <p>Learn about your business, target audience, website and current search presence.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 02</span>
+                    <h3>Research</h3>
+                    <p>Study relevant keywords, search intent, competitors and website opportunities.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 03</span>
+                    <h3>Optimize</h3>
+                    <p>Improve website structure, technical elements and content based on the strategy.</p>
+                </div>
+                <div class="process-item">
+                    <span>STEP 04</span>
+                    <h3>Measure</h3>
+                    <p>Review search performance and use insights to plan further improvements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="local-seo">
+        <div class="container local-grid">
+            <div>
+                <div class="eyebrow">Local Search Visibility</div>
+                <h2>Help Local Customers Discover Your Business.</h2>
+                <p>For businesses serving a particular city or area, local SEO helps make business information more accessible when people search for nearby services.</p>
+                <p>GVM is based in Ahmedabad, Gujarat, and understands the importance of clear local business information and location-focused search content.</p>
+                <a href="contact.html" class="primary-btn">Discuss Local SEO ↗</a>
+            </div>
+            <ul class="local-list">
+                <li>Google Business Profile information</li>
+                <li>Local search keyword planning</li>
+                <li>Business name, address and phone consistency</li>
+                <li>Location-focused website content</li>
+                <li>Customer review management guidance</li>
+                <li>Local search performance monitoring</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="faq">
+        <div class="container">
+            <div class="section-heading">
+                <div class="eyebrow">Frequently Asked Questions</div>
+                <h2>Understanding SEO Better.</h2>
+                <p>Some common questions about search engine optimization and how it supports a business website.</p>
+            </div>
+            <div class="faq-list">
+                <div class="faq-item">
+                    <h3>What is SEO?</h3>
+                    <p>SEO stands for Search Engine Optimization. It involves improving a website's content, technical setup and overall search relevance to help it appear in relevant unpaid search results.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>How long does SEO take to show results?</h3>
+                    <p>SEO is a gradual process. The time required depends on factors such as website condition, competition, content quality, industry and the work being implemented. No specific ranking timeline can be guaranteed.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>What is the difference between SEO and Google Ads?</h3>
+                    <p>SEO focuses on improving unpaid search visibility, while Google Ads uses paid advertising placements. Both can support a broader digital marketing strategy.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Why is local SEO important?</h3>
+                    <p>Local SEO helps businesses improve their visibility for searches related to a specific location, making it easier for nearby audiences to discover relevant business information.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Does SEO guarantee the first position on Google?</h3>
+                    <p>No. Search rankings are influenced by many factors and change over time. A responsible SEO strategy focuses on useful improvements and measurable progress rather than guaranteed positions.</p>
+                </div>
+                <div class="faq-item">
+                    <h3>Can a new website start SEO?</h3>
+                    <p>Yes. A new website can begin with a clear structure, useful content, relevant keyword research and a technically sound foundation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <div class="eyebrow">Let's Build Your Search Presence</div>
+            <h2>Ready to Improve Your Website's Visibility?</h2>
+            <p>Tell us about your business and website. Let's discuss an SEO approach that supports your digital goals.</p>
+            <a href="contact.html" class="primary-btn">Get in Touch with GVM ↗</a>
+        </div>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div>
+                <div class="footer-logo">GVM<span>.</span></div>
+                <p>Building Brands. Driving Growth. Thoughtful digital marketing solutions for businesses ready to move forward.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Our Services</h4>
+                <ul>
+                    <li><a href="seo.html">SEO</a></li>
+                    <li><a href="social-media.html">Social Media Marketing</a></li>
+                    <li><a href="performance-marketing.html">Performance Marketing</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Contact</h4>
+                <ul>
+                    <li>Ahmedabad, Gujarat, India</li>
+                    <li><a href="mailto:rajveervanzara180@gmail.com">Email GVM</a></li>
+                    <li><a href="tel:+918488997222">+91 8488997222</a></li>
+                    <li><a href="contact.html">Send an Enquiry</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year"></span> GVM. All rights reserved.</span>
+            <span>Building Brands. Driving Growth.</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    menuBtn.addEventListener("click", function() {
+        const isOpen = navLinks.classList.toggle("show");
+        menuBtn.setAttribute("aria-expanded", isOpen);
+    });
+
+    navLinks.querySelectorAll("a").forEach(function(link) {
+        link.addEventListener("click", function() {
+            navLinks.classList.remove("show");
+            menuBtn.setAttribute("aria-expanded", "false");
+        });
+    });
+</script>
+
+</body>
+</html>
